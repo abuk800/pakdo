@@ -1,0 +1,18 @@
+/* C · Redaktionelle Boutique: Schwarz-Weiß, schmale Versal-Headlines zweifarbig, nummerierte Kacheln, Grün als einzige Farbe */
+:root{--fd:'Big Shoulders Display';--fb:'Hanken Grotesk';--bg:#fff;--ink:#0d0d0d;--hdr:#fff;--hot:#f4f4f2;--green-d:#2f6b00;--r:2px;--tagbg:#fff}
+body{background:#fff;color:#0d0d0d}h1,h2,h3{text-transform:uppercase;font-weight:900;letter-spacing:0;line-height:.95}
+h1{font-size:clamp(48px,8.4vw,124px);max-width:12ch}.kw{display:block;font:600 14px var(--fb);letter-spacing:.1em;margin-bottom:14px;color:#2f6b00}.h1b{color:#9a9a96;opacity:1}h2{font-size:clamp(34px,5.4vw,76px);max-width:20ch}h3{font-size:26px}
+.lbl{border:0;border-bottom:3px solid #0d0d0d;border-radius:0;padding:0 0 6px;color:#0d0d0d}.dot.blau{background:#0d0d0d}.dot.gruen{background:var(--green)}
+.hero{background:#f4f4f2;border-bottom:1px solid #0d0d0d}.hero .cards{filter:grayscale(1)}
+.card{border-radius:0;border:1px solid #0d0d0d;box-shadow:none}.proof{background:#0d0d0d;color:#fff}
+.btn{border-radius:0;background:var(--green);color:#0d0d0d;text-transform:uppercase;letter-spacing:.06em;font-size:15px}.btn.ghost{background:transparent}
+.photo img,.ph-img{filter:grayscale(1) contrast(1.1);border-radius:0}.ph-img{filter:none}
+.pakaneo{background:#0d0d0d;color:#fff}.pakaneo .tag-label span{border-color:#fff;border-radius:0;background:#0d0d0d;color:#fff}.pakaneo .lbl{color:#fff;border-color:#fff}.pakaneo .tag-label .straw{color:#fff}
+.tiles{gap:0;border-top:1px solid #0d0d0d;border-left:1px solid #0d0d0d}.tile{border:0;border-right:1px solid #0d0d0d;border-bottom:1px solid #0d0d0d;padding:28px 22px;min-height:260px;position:relative}.tile .n{font:900 72px var(--fd);color:#d6d6d2;position:absolute;right:16px;top:8px}.tile h3{margin-top:90px}
+.tile:last-child{background:var(--green);}.tile:last-child .n{color:#0d0d0d}
+.vergleich td:nth-child(3){background:#f4f4f2}.vergleich{background:#fff}
+.tier,.finder,.four li,.bausteine li,details,.systems li,.tiktok,form{border-radius:0}.tier{border-color:#0d0d0d}.tier.hot{border:3px solid #0d0d0d;box-shadow:8px 8px 0 var(--green)}
+.ic{border-radius:0;background:#0d0d0d;color:#fff}.four li::before{color:#0d0d0d;font-size:56px}
+.partner{background:#f4f4f2}blockquote{font-weight:800;text-transform:uppercase;border-left-width:8px;font-size:clamp(24px,3.4vw,44px);line-height:1}cite{text-transform:none}
+.closing{background:#0d0d0d;color:#fff}.closing .micro{color:#fff}.ftr{background:#0d0d0d}.mbar .ghost{color:#0d0d0d}.tel{color:#fff}
+.hdr{border-bottom:1px solid #0d0d0d}
