@@ -4,7 +4,7 @@ import pathlib
 OUT = pathlib.Path(__file__).resolve().parent.parent / "entwurf"
 PH = lambda t: f'<span class="ph">[{t} folgt]</span>'
 IMG = "https://pakdo.eu/wp-content/uploads/2026/12/"
-LOGO, REGAL, HALLE = IMG+"pakdo-test-start-logo.webp", IMG+"pakdo-test-start-regalgang.webp", IMG+"pakdo-test-start-palettenhalle.webp"
+LOGO, REGAL, HALLE = "assets/logo.webp", "assets/regalgang.webp", "assets/palettenhalle.webp"
 
 DIR = {
  "a": dict(name="A · Der Weg des Pakets", fonts="Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400;500;600",
@@ -71,6 +71,7 @@ def page(k):
     return f'''<!DOCTYPE html>
 <html lang="de" class="dir-{k}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Entwurf {d["name"]} – Pakdo Fulfillment für Onlineshops</title>
+<meta name="claude:search" content="Entwurf einer Startseite für Pakdo, ein Fulfillment-Unternehmen für Onlineshops aus Reutlingen. Einseitige Landingpage mit Hero, Pakaneo-Lagerprinzip, Kosten-Paketen, Paket-Finder und zweistufigem Anfrageformular. Richtung {d["name"]}.">
 <meta name="description" content="Pakdo: Fulfillment für Onlineshops aus Reutlingen. Wir lagern, packen und versenden in deinem Namen. Fester Ansprechpartner, Kosten, die du verstehst.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family={d["fonts"]}&display=swap" rel="stylesheet">
@@ -105,7 +106,7 @@ def page(k):
  <div class="morph" id="morph"><div class="code" aria-hidden="true">Gang 14 · Regal C3 · Platz 4589</div>
   <div class="tag-label" role="img" aria-label="Beispiel-Etikett: Berliner Straße, Bereich Elefant, Blaue Ebene, Lagerplatz Erdbeere"><span><i>Straße</i>Berliner Straße</span><span><i>Tier</i>Elefant</span><span><i>Farbe</i><u class="dot blau"></u>Blaue Ebene</span><span><i>Symbol</i><u class="straw">●</u>Erdbeere</span></div></div>
  <p class="proofline">Ergebnis: praktisch null Kommissionierfehler. {PH("Messwert")} · Patent: {PH("Nummer, nur mit Nummer als patentiert nennen")}</p>
- <figure class="photo"><img loading="lazy" src="{REGAL}" alt="Regalgang im Pakdo-Lager"><figcaption>Regalgang bei Pakdo (Foto von pakdo.eu, Original durch Pakdo-Fotos ersetzen)</figcaption></figure></div></section>
+ <figure class="photo"><img loading="lazy" src="{REGAL}" alt="Regalgang im Pakdo-Lager"><figcaption>Regalgang bei Pakdo (Foto von pakdo.eu, später durch aktuelle Pakdo-Fotos ersetzen)</figcaption></figure></div></section>
 
 <section class="weg sec" id="weg"><div class="wrap">
  <h2>Vom Wareneingang bis zur Haustür deiner Kundin. In deinem Namen.</h2>{weg}
